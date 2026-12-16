@@ -43,15 +43,6 @@
 - Member of the **NJU RoboMaster Vision Team**, working on real-time detection, PnP pose estimation, and prediction.
 - Learning by building — turning coursework and ideas into runnable code and clean interactive demos.
 
-### Featured Work / 代表项目
-
-| Project | Stack | Summary |
-| --- | --- | --- |
-| [**rui-whale.github.io**](https://rui-whale.github.io) | React · Vite · Glitch UI | Interactive personal site with terminal, project filters, and motion FX. |
-| [**zero-to-tech**](https://github.com/rui-whale/zero-to-tech) | Vite · JS · CSS | Modern frontend engineering playground and web fundamentals lab. |
-| **Armor Plate Vision** | OpenCV · C++ / Python | Two-stage armor detection, `SOLVEPNP_IPPE` pose solving, and prediction. |
-| **MazeRace** | C · EasyX · BFS | Multi-file Windows maze-racing engine with BFS pathfinding & high-DPI UI. |
-
 ---
 
 ### Activity / 贡献轨迹

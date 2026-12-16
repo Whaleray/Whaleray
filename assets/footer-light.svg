@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="68" viewBox="0 0 1200 68" role="img" aria-label="Leviathan Deep-Sea Signal Footer - Light Mode">
+  <defs>
+    <linearGradient id="wave-grad-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e11d48" stop-opacity="0.2" />
+      <stop offset="28%" stop-color="#0284c7" stop-opacity="0.75" />
+      <stop offset="72%" stop-color="#0369a1" stop-opacity="0.75" />
+      <stop offset="100%" stop-color="#059669" stop-opacity="0.2" />
+    </linearGradient>
+    <style>
+      .mono { font-family: 'Cascadia Code', 'JetBrains Mono', Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="66" rx="12" fill="#f8fafc" stroke="#0284c7" stroke-opacity="0.24" stroke-width="1.2" />
+  <path d="M 24 38 Q 140 16, 260 38 T 500 38 T 740 38 T 980 38 T 1176 38" fill="none" stroke="url(#wave-grad-light)" stroke-width="1.6" />
+  <path d="M 24 44 Q 160 62, 300 44 T 600 44 T 900 44 T 1176 44" fill="none" stroke="#e11d48" stroke-opacity="0.24" stroke-width="1.1" stroke-dasharray="5 6" />
+
+  <text x="600" y="38" text-anchor="middle" class="mono" font-size="12" fill="#475569" letter-spacing="2.2">
+    END OF TRANSMISSION  //  LEVIATHAN @ RUI-WHALE  //  KEEP BUILDING
+  </text>
+</svg>

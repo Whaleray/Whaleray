@@ -27,12 +27,20 @@
   <img src="https://img.shields.io/badge/React-1e293b?style=flat-square&logo=react&logoColor=38bdf8" alt="React" />
 </p>
 
----
-
-- **Now**: Studying CS & AI fundamentals at Nanjing University, building with the RoboMaster Vision Team.
-- **Interests**: Computer Vision, Deep Learning, Systems & Interactive Web.
-- **Projects**: More interactive demos live on [**rui-whale.github.io**](https://rui-whale.github.io).
+<p align="center">
+  <img src="./assets/focus-dark.svg#gh-dark-mode-only" alt="Leviathan focus areas for dark mode" width="100%" />
+  <img src="./assets/focus-light.svg#gh-light-mode-only" alt="Leviathan focus areas for light mode" width="100%" />
+</p>
 
 <p align="center">
-  <img src="./github-metrics.svg" alt="GitHub Metrics" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rui-whale/rui-whale/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rui-whale/rui-whale/output/github-snake.svg" />
+    <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/rui-whale/rui-whale/output/github-snake-dark.svg" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
+  <img src="./assets/footer-dark.svg#gh-dark-mode-only" alt="End of transmission" width="100%" />
+  <img src="./assets/footer-light.svg#gh-light-mode-only" alt="End of transmission" width="100%" />
 </p>

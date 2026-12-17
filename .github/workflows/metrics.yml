@@ -16,11 +16,21 @@ permissions:
 jobs:
   github-metrics:
     runs-on: ubuntu-latest
-    # Runs automatically once you add a Personal Access Token named METRICS_TOKEN
-    # under Settings -> Secrets and variables -> Actions.
-    if: ${{ secrets.METRICS_TOKEN != '' }}
     steps:
+      - name: Check METRICS_TOKEN availability
+        id: token
+        env:
+          METRICS_TOKEN: ${{ secrets.METRICS_TOKEN }}
+        run: |
+          if [ -n "$METRICS_TOKEN" ]; then
+            echo "available=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "available=false" >> "$GITHUB_OUTPUT"
+            echo "METRICS_TOKEN secret is not configured; skipping metrics generation."
+          fi
+
       - name: Generate GitHub metrics SVG
+        if: steps.token.outputs.available == 'true'
         uses: lowlighter/metrics@latest
         with:
           filename: github-metrics.svg

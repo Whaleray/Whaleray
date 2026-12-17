@@ -13,7 +13,7 @@
     <img src="https://img.shields.io/badge/GitHub-@rui--whale-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <a href="https://github.com/rui-whale/zero-to-tech">
-    <img src="https://img.shields.io/badge/Lab-zero--to--tech-e11d48?style=for-the-badge&logo=vite&logoColor=white" alt="zero-to-tech" />
+    <img src="https://img.shields.io/badge/Lab-zero--to--tech-e11d48?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="zero-to-tech" />
   </a>
 </p>
 
@@ -27,7 +27,7 @@
   <img src="https://img.shields.io/badge/Python-1e293b?style=flat-square&logo=python&logoColor=38bdf8" alt="Python" />
   <img src="https://img.shields.io/badge/PyTorch-1e293b?style=flat-square&logo=pytorch&logoColor=f43f5e" alt="PyTorch" />
   <img src="https://img.shields.io/badge/OpenCV-1e293b?style=flat-square&logo=opencv&logoColor=22d3ee" alt="OpenCV" />
-  <img src="https://img.shields.io/badge/React%20%2F%20Vite-1e293b?style=flat-square&logo=react&logoColor=38bdf8" alt="React and Vite" />
+  <img src="https://img.shields.io/badge/React%20%2F%20Next.js-1e293b?style=flat-square&logo=nextdotjs&logoColor=38bdf8" alt="React and Next.js" />
 </p>
 
 <p align="center">

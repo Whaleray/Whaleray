@@ -1,21 +1,21 @@
 <p align="center">
-  <a href="https://rui-whale.github.io/zero-to-tech/">
+  <a href="https://whaleray.github.io/zero-to-tech/">
     <img src="./assets/banner-dark.svg#gh-dark-mode-only" alt="LEVIATHAN banner for dark mode" width="100%" />
     <img src="./assets/banner-light.svg#gh-light-mode-only" alt="LEVIATHAN banner for light mode" width="100%" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://rui-whale.github.io/zero-to-tech/">
+  <a href="https://whaleray.github.io/zero-to-tech/">
     <img src="https://img.shields.io/badge/Live%20Site-zero--to--tech-0891b2?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Live Site" />
   </a>
-  <a href="https://github.com/rui-whale?tab=repositories">
-    <img src="https://img.shields.io/badge/GitHub-@rui--whale-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <a href="https://github.com/Whaleray?tab=repositories">
+    <img src="https://img.shields.io/badge/GitHub-@Whaleray-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <a href="https://github.com/rui-whale/learn-opencv">
+  <a href="https://github.com/Whaleray/learn-opencv">
     <img src="https://img.shields.io/badge/Vision-learn--opencv-5c3ee8?style=for-the-badge&logo=opencv&logoColor=white" alt="learn-opencv" />
   </a>
-  <a href="https://github.com/rui-whale/learn-pytorch">
+  <a href="https://github.com/Whaleray/learn-pytorch">
     <img src="https://img.shields.io/badge/DL-learn--pytorch-ee4c2c?style=for-the-badge&logo=pytorch&logoColor=white" alt="learn-pytorch" />
   </a>
 </p>
@@ -52,10 +52,10 @@
 
 | Repository | Stack | Highlights |
 | --- | --- | --- |
-| [**learn-opencv**](https://github.com/rui-whale/learn-opencv) | Python · OpenCV · NumPy | Image processing, multi-view camera calibration (`0.071 px` RMS), PnP pose estimation, and two-stage RoboMaster armor vision |
-| [**learn-pytorch**](https://github.com/rui-whale/learn-pytorch) | Python · PyTorch · CUDA | Data pipelines, core `nn.Module` building blocks, and CIFAR-10 CNN benchmark (`67.75%` → `87.47%` Top-1) |
-| [**zero-to-tech**](https://github.com/rui-whale/zero-to-tech) | Next.js · React · Anime.js | Data-driven personal site & Chinese Text Lab, deployed live via [GitHub Pages](https://rui-whale.github.io/zero-to-tech/) |
-| [**cs61a**](https://github.com/rui-whale/cs61a) | Python · Gleam | UC Berkeley CS61A study journal — Hog, Cats, Ants, and Gleam interpreter |
+| [**learn-opencv**](https://github.com/Whaleray/learn-opencv) | Python · OpenCV · NumPy | Image processing, multi-view camera calibration (`0.071 px` RMS), PnP pose estimation, and two-stage RoboMaster armor vision |
+| [**learn-pytorch**](https://github.com/Whaleray/learn-pytorch) | Python · PyTorch · CUDA | Data pipelines, core `nn.Module` building blocks, and CIFAR-10 CNN benchmark (`67.75%` → `87.47%` Top-1) |
+| [**zero-to-tech**](https://github.com/Whaleray/zero-to-tech) | Next.js · React · Anime.js | Data-driven personal site & Chinese Text Lab, deployed live via [GitHub Pages](https://whaleray.github.io/zero-to-tech/) |
+| [**cs61a**](https://github.com/Whaleray/cs61a) | Python · Gleam | UC Berkeley CS61A study journal — Hog, Cats, Ants, and Gleam interpreter |
 
 ---
 
@@ -63,9 +63,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rui-whale/rui-whale/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rui-whale/rui-whale/output/github-snake.svg" />
-    <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/rui-whale/rui-whale/output/github-snake-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Whaleray/Whaleray/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Whaleray/Whaleray/output/github-snake.svg" />
+    <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/Whaleray/Whaleray/output/github-snake-dark.svg" width="100%" />
   </picture>
 </p>
 

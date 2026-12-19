@@ -35,7 +35,7 @@ jobs:
         with:
           filename: github-metrics.svg
           token: ${{ secrets.METRICS_TOKEN }}
-          user: rui-whale
+          user: Whaleray
           template: classic
           base: header, activity, community, repositories, metadata
           config_timezone: Asia/Shanghai

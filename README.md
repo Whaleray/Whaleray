@@ -44,6 +44,9 @@
 
 - Undergraduate at **Nanjing University (NJU)**, moving toward **Intelligent Science & Technology**.
 - Member of the **NJU RoboMaster Vision Team**, working on real-time detection, PnP pose estimation, and prediction.
+- Practicing computer vision and deep learning in [learn-opencv](https://github.com/Whaleray/learn-opencv) and [learn-pytorch](https://github.com/Whaleray/learn-pytorch); personal site: [zero-to-tech](https://whaleray.github.io/zero-to-tech/).
+- Course notes: [cs61a](https://github.com/Whaleray/cs61a), [CS231n-notes](https://github.com/Whaleray/CS231n-notes) (Stanford CS231n 2025, Chinese), and [CPL-Notes](https://github.com/Whaleray/CPL-Notes) (智能程序设计-C linked lists).
+- Recent experiment: [Mini-rsi-coder](https://github.com/Whaleray/Mini-rsi-coder), a controlled comparison of coding-agent feedback strategies.
 - Learning by building — turning coursework and ideas into runnable code and clean interactive demos.
 
 ---
@@ -57,6 +60,8 @@
 | [**learn-pytorch**](https://github.com/Whaleray/learn-pytorch) | Python · PyTorch · CUDA | Data pipelines, core `nn.Module` building blocks, and CIFAR-10 CNN benchmark (`67.75%` → `87.47%` Top-1) |
 | [**zero-to-tech**](https://github.com/Whaleray/zero-to-tech) | Next.js · React · Anime.js | Data-driven personal site & Chinese Text Lab, deployed live via [GitHub Pages](https://whaleray.github.io/zero-to-tech/) |
 | [**cs61a**](https://github.com/Whaleray/cs61a) | Python · Gleam | UC Berkeley CS61A study journal — Hog, Cats, Ants, and Gleam interpreter |
+| [**CS231n-notes**](https://github.com/Whaleray/CS231n-notes) | XeLaTeX · CTeX · PDF | Stanford CS231n (2025) Chinese lecture notes: `5` lectures and `181` pages covering backpropagation, CNN training, RNN, attention/Transformer, and detection/segmentation/visualization; still being updated |
+| [**CPL-Notes**](https://github.com/Whaleray/CPL-Notes) | C · PDF | CPL（智能程序设计-C）linked-list lecture notes: a `26`-page PDF on LeetCode linked-list problems, covering sentinel nodes, fast/slow pointers, three-pointer reversal, and LRU, with supplementary C solutions |
 
 ---
 

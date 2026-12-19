@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="170" viewBox="0 0 960 170" role="img" aria-label="GitHub Metrics Placeholder">
   <rect x="1" y="1" width="958" height="168" rx="12" fill="#0a1020" stroke="#22d3ee" stroke-opacity="0.28" stroke-width="1.2" />
-  <text x="36" y="54" font-family="Consolas, monospace" font-size="14" fill="#22d3ee" letter-spacing="1.5">$ metrics --sync --user rui-whale</text>
+  <text x="36" y="54" font-family="Consolas, monospace" font-size="14" fill="#22d3ee" letter-spacing="1.5">$ metrics --sync --user Whaleray</text>
   <text x="36" y="92" font-family="'Segoe UI', system-ui, sans-serif" font-size="18" font-weight="600" fill="#f1f5f9">GitHub Signal Card Ready for Automated Sync</text>
   <text x="36" y="126" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" fill="#94a3b8">Add METRICS_TOKEN in repository Secrets and run the "Update GitHub Metrics" workflow to replace this card with live 3D stats.</text>
 </svg>

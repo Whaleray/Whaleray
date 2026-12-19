@@ -52,6 +52,7 @@
 
 | Repository | Stack | Highlights |
 | --- | --- | --- |
+| [**Mini-rsi-coder**](https://github.com/Whaleray/Mini-rsi-coder) | Python · OpenAI SDK · deepseek-chat | Controlled comparison of coding-agent feedback: G0 single-shot, G1 naive retry, G2 self-refine, and G3 frozen lessons from development-set failures, graded in an isolated sandbox. Test `run1` G3 Pass@1 `5/6` (`83.3%`) vs `2/6` (`33.3%`) for G0/G1/G2; G3 reached `6/6` final with fewer tokens than G1 and G2 |
 | [**learn-opencv**](https://github.com/Whaleray/learn-opencv) | Python · OpenCV · NumPy | Image processing, multi-view camera calibration (`0.071 px` RMS), PnP pose estimation, and two-stage RoboMaster armor vision |
 | [**learn-pytorch**](https://github.com/Whaleray/learn-pytorch) | Python · PyTorch · CUDA | Data pipelines, core `nn.Module` building blocks, and CIFAR-10 CNN benchmark (`67.75%` → `87.47%` Top-1) |
 | [**zero-to-tech**](https://github.com/Whaleray/zero-to-tech) | Next.js · React · Anime.js | Data-driven personal site & Chinese Text Lab, deployed live via [GitHub Pages](https://whaleray.github.io/zero-to-tech/) |

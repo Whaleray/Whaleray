@@ -1,13 +1,13 @@
 <p align="center">
-  <a href="https://whaleray.github.io/zero-to-tech/">
+  <a href="https://whaleray.github.io/Personal_profile/">
     <img src="./assets/banner-dark.svg#gh-dark-mode-only" alt="LEVIATHAN banner for dark mode" width="100%" />
     <img src="./assets/banner-light.svg#gh-light-mode-only" alt="LEVIATHAN banner for light mode" width="100%" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://whaleray.github.io/zero-to-tech/">
-    <img src="https://img.shields.io/badge/Live%20Site-zero--to--tech-0891b2?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Live Site" />
+  <a href="https://whaleray.github.io/Personal_profile/">
+    <img src="https://img.shields.io/badge/Live%20Site-Personal__profile-0891b2?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Live Site" />
   </a>
   <a href="https://github.com/Whaleray?tab=repositories">
     <img src="https://img.shields.io/badge/GitHub-@Whaleray-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
@@ -44,7 +44,7 @@
 
 - Undergraduate at **Nanjing University (NJU)**, moving toward **Intelligent Science & Technology**.
 - Member of the **NJU RoboMaster Vision Team**, working on real-time detection, PnP pose estimation, and prediction.
-- Practicing computer vision and deep learning in [learn-opencv](https://github.com/Whaleray/learn-opencv) and [learn-pytorch](https://github.com/Whaleray/learn-pytorch); personal site: [zero-to-tech](https://whaleray.github.io/zero-to-tech/).
+- Practicing computer vision and deep learning in [learn-opencv](https://github.com/Whaleray/learn-opencv) and [learn-pytorch](https://github.com/Whaleray/learn-pytorch); personal site: [Personal_profile](https://whaleray.github.io/Personal_profile/).
 - Course notes: [cs61a](https://github.com/Whaleray/cs61a), [CS231n-notes](https://github.com/Whaleray/CS231n-notes) (Stanford CS231n 2025, Chinese), and [CPL-Notes](https://github.com/Whaleray/CPL-Notes) (智能程序设计-C linked lists).
 - Recent experiment: [Mini-rsi-coder](https://github.com/Whaleray/Mini-rsi-coder), a controlled comparison of coding-agent feedback strategies.
 - Learning by building — turning coursework and ideas into runnable code and clean interactive demos.
@@ -55,6 +55,7 @@
 
 | Repository | Stack | Highlights |
 | --- | --- | --- |
+| [**Personal_profile**](https://github.com/Whaleray/Personal_profile) | Next.js · React · Tailwind CSS · Framer Motion · Zustand | Personal homepage with dual-scene aurora scroll crossfade, interactive terminal, technical practice showcase, and study notes archive, deployed via [GitHub Pages](https://whaleray.github.io/Personal_profile/) |
 | [**Mini-rsi-coder**](https://github.com/Whaleray/Mini-rsi-coder) | Python · OpenAI SDK · deepseek-chat | Controlled comparison of coding-agent feedback: G0 single-shot, G1 naive retry, G2 self-refine, and G3 frozen lessons from development-set failures, graded in an isolated sandbox. Test `run1` G3 Pass@1 `5/6` (`83.3%`) vs `2/6` (`33.3%`) for G0/G1/G2; G3 reached `6/6` final with fewer tokens than G1 and G2 |
 | [**learn-opencv**](https://github.com/Whaleray/learn-opencv) | Python · OpenCV · NumPy | Image processing, multi-view camera calibration (`0.071 px` RMS), PnP pose estimation, and two-stage RoboMaster armor vision |
 | [**learn-pytorch**](https://github.com/Whaleray/learn-pytorch) | Python · PyTorch · CUDA | Data pipelines, core `nn.Module` building blocks, and CIFAR-10 CNN benchmark (`67.75%` → `87.47%` Top-1) |

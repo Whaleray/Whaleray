@@ -1,22 +1,34 @@
 <p align="center">
   <a href="https://whaleray.github.io/Personal_profile/">
-    <img src="./assets/banner-dark.svg#gh-dark-mode-only" alt="Whaleray banner" width="100%" />
-    <img src="./assets/banner-light.svg#gh-light-mode-only" alt="Whaleray banner" width="100%" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
+      <img alt="LEVIATHAN (Whaleray) banner" src="./assets/banner-dark.svg" width="100%" />
+    </picture>
   </a>
 </p>
 
 <p align="center">
   <a href="https://github.com/Whaleray/Mini-rsi-coder">
-    <img src="./assets/card-rsi-dark.svg#gh-dark-mode-only" alt="Mini-rsi-coder" width="32.5%" />
-    <img src="./assets/card-rsi-light.svg#gh-light-mode-only" alt="Mini-rsi-coder" width="32.5%" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-rsi-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-rsi-light.svg" />
+      <img alt="Mini-rsi-coder" src="./assets/card-rsi-dark.svg" width="32.5%" />
+    </picture>
   </a>
   <a href="https://github.com/Whaleray/learn-opencv">
-    <img src="./assets/card-cv-dark.svg#gh-dark-mode-only" alt="learn-opencv" width="32.5%" />
-    <img src="./assets/card-cv-light.svg#gh-light-mode-only" alt="learn-opencv" width="32.5%" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-cv-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-cv-light.svg" />
+      <img alt="learn-opencv" src="./assets/card-cv-dark.svg" width="32.5%" />
+    </picture>
   </a>
   <a href="https://github.com/Whaleray/learn-pytorch">
-    <img src="./assets/card-dl-dark.svg#gh-dark-mode-only" alt="learn-pytorch" width="32.5%" />
-    <img src="./assets/card-dl-light.svg#gh-light-mode-only" alt="learn-pytorch" width="32.5%" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-dl-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-dl-light.svg" />
+      <img alt="learn-pytorch" src="./assets/card-dl-dark.svg" width="32.5%" />
+    </picture>
   </a>
 </p>
 

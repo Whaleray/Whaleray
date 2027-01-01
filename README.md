@@ -1,63 +1,75 @@
 <p align="center">
   <a href="https://whaleray.github.io/Personal_profile/">
-    <img src="./assets/banner-dark.svg#gh-dark-mode-only" alt="Whaleray banner" width="100%" />
-    <img src="./assets/banner-light.svg#gh-light-mode-only" alt="Whaleray banner" width="100%" />
+    <img src="./assets/banner-dark.svg#gh-dark-mode-only" alt="Whaleray aurora banner" width="100%" />
+    <img src="./assets/banner-light.svg#gh-light-mode-only" alt="Whaleray aurora banner" width="100%" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://whaleray.github.io/Personal_profile/"><strong>Personal Site</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/Whaleray/Mini-rsi-coder">Mini-rsi-coder</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/Whaleray/learn-opencv">learn-opencv</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/Whaleray/learn-pytorch">learn-pytorch</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/Whaleray?tab=repositories">All Repos</a>
+  <a href="https://whaleray.github.io/Personal_profile/">
+    <img src="https://img.shields.io/badge/Personal_Site-Live_↗-0f172a?style=for-the-badge&logo=nextdotjs&logoColor=7dd3fc" alt="Personal Site" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/Whaleray?tab=repositories">
+    <img src="https://img.shields.io/badge/Repositories-@Whaleray-0f172a?style=for-the-badge&logo=github&logoColor=e2e8f0" alt="Repositories" />
+  </a>
 </p>
-
----
-
-### About
-
-Undergraduate at **Nanjing University (NJU)**, heading toward **Intelligent Science & Technology**, and member of the **RoboMaster Vision Team**.  
-I prefer turning coursework and ideas into reproducible code, measurable benchmarks, and clean interactive demos.
 
 ---
 
 ### Featured Projects
 
-| Project | What it does & key result | Stack |
-| --- | --- | --- |
-| [**Mini-rsi-coder**](https://github.com/Whaleray/Mini-rsi-coder) | Controlled comparison of coding-agent feedback strategies (G0 single-shot, G1 naive retry, G2 self-refine, G3 frozen lessons) graded in an isolated sandbox. Test `run1`: G3 Pass@1 **`5/6` (`83.3%`)** vs `2/6` (`33.3%`) baseline, reaching `6/6` final with fewer tokens. | Python · OpenAI SDK · DeepSeek |
-| [**learn-opencv**](https://github.com/Whaleray/learn-opencv) | Structured CV practice covering HSV/contour processing, multi-view camera calibration (**`0.071 px` RMS**), PnP pose estimation, and two-stage RoboMaster armor plate detection & motion prediction. | Python · OpenCV · NumPy |
-| [**learn-pytorch**](https://github.com/Whaleray/learn-pytorch) | From custom `Dataset` and core `nn.Module` layers to a reproducible CIFAR-10 CNN benchmark (**`67.75%` → `87.47%` Top-1**) with training curves and inference CLI. | Python · PyTorch · CUDA |
-
-> Also visit my live homepage [**whaleray.github.io/Personal_profile**](https://whaleray.github.io/Personal_profile/) — built with Next.js, TypeScript, Framer Motion, and a Cloudflare Worker counter.
+<p align="center">
+  <a href="https://github.com/Whaleray/Mini-rsi-coder">
+    <img src="./assets/card-rsi-dark.svg#gh-dark-mode-only" alt="Mini-rsi-coder" width="32%" />
+    <img src="./assets/card-rsi-light.svg#gh-light-mode-only" alt="Mini-rsi-coder" width="32%" />
+  </a>
+  <a href="https://github.com/Whaleray/learn-opencv">
+    <img src="./assets/card-cv-dark.svg#gh-dark-mode-only" alt="learn-opencv" width="32%" />
+    <img src="./assets/card-cv-light.svg#gh-light-mode-only" alt="learn-opencv" width="32%" />
+  </a>
+  <a href="https://github.com/Whaleray/learn-pytorch">
+    <img src="./assets/card-dl-dark.svg#gh-dark-mode-only" alt="learn-pytorch" width="32%" />
+    <img src="./assets/card-dl-light.svg#gh-light-mode-only" alt="learn-pytorch" width="32%" />
+  </a>
+</p>
 
 ---
 
-### Stack
+### About & Stack
 
-`C / C++` · `Python` · `PyTorch` · `OpenCV` · `TypeScript` · `Next.js` · `React` · `Tailwind CSS`
+Undergraduate at **Nanjing University (NJU)**, moving toward **Intelligent Science & Technology**, and member of the **RoboMaster Vision Team**.  
+Turning coursework and ideas into reproducible benchmarks, vision pipelines, and clean interactive interfaces.
+
+<p>
+  <img src="https://img.shields.io/badge/C%2FC++-0f172a?style=flat-square&logo=cplusplus&logoColor=7dd3fc" alt="C/C++" />
+  <img src="https://img.shields.io/badge/Python-0f172a?style=flat-square&logo=python&logoColor=7dd3fc" alt="Python" />
+  <img src="https://img.shields.io/badge/PyTorch-0f172a?style=flat-square&logo=pytorch&logoColor=a5b4fc" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/OpenCV-0f172a?style=flat-square&logo=opencv&logoColor=67e8f9" alt="OpenCV" />
+  <img src="https://img.shields.io/badge/TypeScript-0f172a?style=flat-square&logo=typescript&logoColor=7dd3fc" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Next.js-0f172a?style=flat-square&logo=nextdotjs&logoColor=e2e8f0" alt="Next.js" />
+  <img src="https://img.shields.io/badge/React-0f172a?style=flat-square&logo=react&logoColor=67e8f9" alt="React" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-0f172a?style=flat-square&logo=tailwindcss&logoColor=7dd3fc" alt="Tailwind CSS" />
+</p>
 
 <details>
-<summary><strong>Course Notes & Archive (5 repositories)</strong></summary>
+<summary><strong>More Repositories & Study Notes (5)</strong></summary>
 
 <br />
 
 | Repository | Summary |
 | --- | --- |
-| [**Personal_profile**](https://github.com/Whaleray/Personal_profile) | Source code for the Next.js personal homepage and Cloudflare Worker counter |
+| [**Personal_profile**](https://github.com/Whaleray/Personal_profile) | Next.js personal homepage with dual-scene aurora crossfade and Cloudflare Worker counter |
 | [**zero-to-tech**](https://github.com/Whaleray/zero-to-tech) | Earlier Next.js + Anime.js site and Chinese Text Lab ([live](https://whaleray.github.io/zero-to-tech/)) |
 | [**CS231n-notes**](https://github.com/Whaleray/CS231n-notes) | Stanford CS231n (2025) Chinese lecture notes — 5 lectures, 181 pages (XeLaTeX PDF) |
-| [**CPL-Notes**](https://github.com/Whaleray/CPL-Notes) | NJU CPL (C) linked-list lecture notes — 26-page PDF covering sentinel nodes, fast/slow pointers, reversal, and LRU |
+| [**CPL-Notes**](https://github.com/Whaleray/CPL-Notes) | NJU CPL (C) linked-list lecture notes — 26-page PDF (sentinel nodes, fast/slow pointers, reversal, LRU) |
 | [**cs61a**](https://github.com/Whaleray/cs61a) | UC Berkeley CS61A study journal — Hog, Cats, Ants, and Gleam interpreter |
 
 </details>
 
 ---
+
+### Activity
 
 <p align="center">
   <picture>

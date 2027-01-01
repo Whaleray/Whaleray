@@ -1,127 +1,136 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Whaleray — Deep-Sea Aurora Banner (Dark Mode)">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-label="Whaleray Banner (Dark Mode)">
   <defs>
     <linearGradient id="bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#050914" />
-      <stop offset="52%" stop-color="#0b1325" />
-      <stop offset="100%" stop-color="#071b2b" />
+      <stop offset="50%" stop-color="#0b1326" />
+      <stop offset="100%" stop-color="#081d2f" />
     </linearGradient>
-
-    <radialGradient id="aurora-a" cx="76%" cy="46%" r="44%">
-      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.22" />
-      <stop offset="48%" stop-color="#0ea5e9" stop-opacity="0.08" />
+    <radialGradient id="glow-c" cx="80%" cy="50%" r="40%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.24" />
+      <stop offset="55%" stop-color="#0ea5e9" stop-opacity="0.07" />
       <stop offset="100%" stop-color="#050914" stop-opacity="0" />
     </radialGradient>
-
-    <radialGradient id="aurora-b" cx="18%" cy="88%" r="42%">
-      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.18" />
-      <stop offset="55%" stop-color="#0ea5e9" stop-opacity="0.05" />
+    <radialGradient id="glow-i" cx="14%" cy="90%" r="36%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.22" />
       <stop offset="100%" stop-color="#050914" stop-opacity="0" />
     </radialGradient>
-
     <linearGradient id="title-grad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#f8fafc" />
-      <stop offset="70%" stop-color="#e0f2fe" />
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="62%" stop-color="#e0f2fe" />
       <stop offset="100%" stop-color="#7dd3fc" />
     </linearGradient>
-
-    <linearGradient id="accent-line" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.95" />
-      <stop offset="50%" stop-color="#6366f1" stop-opacity="0.55" />
+    <linearGradient id="bar-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee" />
+      <stop offset="55%" stop-color="#818cf8" />
       <stop offset="100%" stop-color="#22d3ee" stop-opacity="0" />
     </linearGradient>
-
-    <pattern id="grid-dark" width="36" height="36" patternUnits="userSpaceOnUse">
-      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#94a3b8" stroke-opacity="0.055" stroke-width="1" />
+    <pattern id="grid-dark" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94a3b8" stroke-opacity="0.055" stroke-width="1" />
     </pattern>
-
-    <clipPath id="card-clip-dark">
-      <rect x="1" y="1" width="1198" height="298" rx="18" />
+    <clipPath id="clip-dark">
+      <rect x="1" y="1" width="1198" height="218" rx="16" />
     </clipPath>
-
     <style>
       .mono { font-family: 'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace; }
       .sans { font-family: 'Inter', 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif; }
       @keyframes sonarWave {
         0% { transform: scale(0.55); opacity: 0.55; }
-        100% { transform: scale(1.22); opacity: 0; }
+        100% { transform: scale(1.25); opacity: 0; }
       }
       @keyframes pulseNode {
-        0%, 100% { opacity: 0.45; }
+        0%, 100% { opacity: 0.5; }
         50% { opacity: 1; }
       }
-      .sonar { transform-origin: 215px 138px; animation: sonarWave 5.4s ease-out infinite; }
-      .sonar-d { transform-origin: 215px 138px; animation: sonarWave 5.4s ease-out 2.7s infinite; }
-      .pulse { animation: pulseNode 3.6s ease-in-out infinite; }
+      .sonar { transform-origin: 182px 104px; animation: sonarWave 5s ease-out infinite; }
+      .pulse { animation: pulseNode 3.4s ease-in-out infinite; }
       @media (prefers-reduced-motion: reduce) {
-        .sonar, .sonar-d, .pulse { animation: none; opacity: 0.25; }
+        .sonar, .pulse { animation: none; opacity: 0.25; }
       }
     </style>
   </defs>
 
-  <g clip-path="url(#card-clip-dark)">
-    <rect width="1200" height="300" fill="url(#bg-dark)" />
-    <rect width="1200" height="300" fill="url(#grid-dark)" />
-    <rect width="1200" height="300" fill="url(#aurora-a)" />
-    <rect width="1200" height="300" fill="url(#aurora-b)" />
+  <g clip-path="url(#clip-dark)">
+    <rect width="1200" height="220" fill="url(#bg-dark)" />
+    <rect width="1200" height="220" fill="url(#grid-dark)" />
+    <rect width="1200" height="220" fill="url(#glow-c)" />
+    <rect width="1200" height="220" fill="url(#glow-i)" />
 
-    <!-- Subtle star/signal specks -->
+    <!-- Subtle star specks -->
     <g fill="#bae6fd" fill-opacity="0.35">
-      <circle cx="620" cy="48" r="1.4" />
-      <circle cx="688" cy="112" r="1.1" />
-      <circle cx="740" cy="242" r="1.3" />
-      <circle cx="1115" cy="54" r="1.5" />
-      <circle cx="1142" cy="218" r="1.2" />
-      <circle cx="560" cy="250" r="1.0" />
+      <circle cx="525" cy="36" r="1.3" />
+      <circle cx="602" cy="182" r="1.1" />
+      <circle cx="770" cy="42" r="1.4" />
+      <circle cx="1142" cy="38" r="1.3" />
+      <circle cx="1126" cy="186" r="1.2" />
     </g>
 
-    <!-- Right-side sonar + geometric whale -->
-    <g transform="translate(760, 12)">
-      <circle cx="215" cy="138" r="108" fill="none" stroke="#22d3ee" stroke-opacity="0.24" stroke-width="1.2" class="sonar" />
-      <circle cx="215" cy="138" r="108" fill="none" stroke="#6366f1" stroke-opacity="0.20" stroke-width="1.2" class="sonar-d" />
-      <circle cx="215" cy="138" r="112" fill="none" stroke="#38bdf8" stroke-opacity="0.14" stroke-dasharray="3 6" />
-      <circle cx="215" cy="138" r="76" fill="none" stroke="#38bdf8" stroke-opacity="0.18" />
-      <line x1="88" y1="138" x2="342" y2="138" stroke="#94a3b8" stroke-opacity="0.09" />
-      <line x1="215" y1="16" x2="215" y2="260" stroke="#94a3b8" stroke-opacity="0.09" />
+    <!-- Left identity block -->
+    <g transform="translate(46, 36)">
+      <circle cx="6" cy="9" r="4" fill="#34d399" class="pulse" />
+      <text x="18" y="13" class="mono" font-size="11.5" fill="#93c5fd" letter-spacing="1.6">NJU · ROBOMASTER VISION · LEVIATHAN</text>
 
-      <path d="M 105 156 L 146 114 L 210 94 L 274 108 L 314 144 L 284 168 L 230 176 L 166 170 Z"
-            fill="#0ea5e9" fill-opacity="0.13" stroke="#7dd3fc" stroke-width="1.5" stroke-opacity="0.82" />
-      <path d="M 308 142 L 348 114 L 336 148 L 354 178 L 306 158 Z"
-            fill="#6366f1" fill-opacity="0.20" stroke="#818cf8" stroke-width="1.35" stroke-opacity="0.80" />
-      <polyline points="146,114 204,140 274,108" fill="none" stroke="#7dd3fc" stroke-width="1" stroke-opacity="0.38" />
-      <polyline points="166,170 204,140 230,176" fill="none" stroke="#7dd3fc" stroke-width="1" stroke-opacity="0.32" />
-      <line x1="204" y1="140" x2="314" y2="144" stroke="#bae6fd" stroke-width="1" stroke-opacity="0.38" />
+      <text x="0" y="72" class="mono" font-size="54" font-weight="800" fill="url(#title-grad)" letter-spacing="3">WHALERAY</text>
+      <rect x="2" y="88" width="380" height="2" rx="1" fill="url(#bar-grad)" />
 
-      <circle cx="146" cy="114" r="3.2" fill="#22d3ee" class="pulse" />
-      <circle cx="210" cy="94" r="2.6" fill="#e2e8f0" />
-      <circle cx="204" cy="140" r="3.8" fill="#818cf8" class="pulse" />
-      <circle cx="274" cy="108" r="3" fill="#7dd3fc" />
-      <circle cx="314" cy="144" r="2.8" fill="#38bdf8" />
-    </g>
-
-    <!-- Left column -->
-    <g transform="translate(56, 52)">
-      <circle cx="6" cy="11" r="4" fill="#34d399" class="pulse" />
-      <text x="20" y="15" class="mono" font-size="12.5" fill="#93c5fd" letter-spacing="1.7">NJU · ROBOMASTER VISION · AI ENGINEERING</text>
-
-      <text x="0" y="84" class="mono" font-size="58" font-weight="800" fill="url(#title-grad)" letter-spacing="3.5">WHALERAY</text>
-      <rect x="2" y="106" width="460" height="2" rx="1" fill="url(#accent-line)" />
-
-      <text x="0" y="140" class="sans" font-size="16" fill="#cbd5e1">
-        Leviathan — turning vision, deep learning, and agent ideas into reproducible code.
+      <text x="0" y="118" class="sans" font-size="15" fill="#cbd5e1">
+        Building vision pipelines, coding-agent evals &amp; clean web apps.
       </text>
 
-      <g transform="translate(0, 170)">
-        <rect x="0" y="0" width="150" height="30" rx="15" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.45" stroke-width="1" />
-        <text x="75" y="19.5" text-anchor="middle" class="mono" font-size="11.5" fill="#e0f2fe">Computer Vision</text>
-
-        <rect x="162" y="0" width="144" height="30" rx="15" fill="#0f172a" stroke="#818cf8" stroke-opacity="0.48" stroke-width="1" />
-        <text x="234" y="19.5" text-anchor="middle" class="mono" font-size="11.5" fill="#e0e7ff">PyTorch &amp; Agents</text>
-
-        <rect x="318" y="0" width="136" height="30" rx="15" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.42" stroke-width="1" />
-        <text x="386" y="19.5" text-anchor="middle" class="mono" font-size="11.5" fill="#e0f2fe">Next.js &amp; C/C++</text>
+      <g transform="translate(0, 134)">
+        <rect x="0" y="0" width="90" height="24" rx="5" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.38" />
+        <text x="45" y="16" text-anchor="middle" class="mono" font-size="10.5" fill="#e0f2fe">C/C++</text>
+        <rect x="98" y="0" width="84" height="24" rx="5" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.38" />
+        <text x="140" y="16" text-anchor="middle" class="mono" font-size="10.5" fill="#e0f2fe">Python</text>
+        <rect x="190" y="0" width="88" height="24" rx="5" fill="#0f172a" stroke="#818cf8" stroke-opacity="0.45" />
+        <text x="234" y="16" text-anchor="middle" class="mono" font-size="10.5" fill="#e0e7ff">PyTorch</text>
+        <rect x="286" y="0" width="88" height="24" rx="5" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.38" />
+        <text x="330" y="16" text-anchor="middle" class="mono" font-size="10.5" fill="#e0f2fe">OpenCV</text>
+        <rect x="382" y="0" width="88" height="24" rx="5" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.38" />
+        <text x="426" y="16" text-anchor="middle" class="mono" font-size="10.5" fill="#e0f2fe">Next.js</text>
       </g>
+    </g>
+
+    <!-- Middle mini telemetry panel (fills horizontal gap cleanly) -->
+    <g transform="translate(558, 44)">
+      <rect x="0" y="0" width="236" height="132" rx="10" fill="#070d1b" fill-opacity="0.82" stroke="#1e293b" stroke-width="1.2" />
+      <circle cx="16" cy="18" r="3.5" fill="#fb7185" fill-opacity="0.8" />
+      <circle cx="28" cy="18" r="3.5" fill="#fbbf24" fill-opacity="0.8" />
+      <circle cx="40" cy="18" r="3.5" fill="#34d399" fill-opacity="0.8" />
+      <text x="56" y="21.5" class="mono" font-size="10" fill="#64748b">focus.json</text>
+      <line x1="0" y1="32" x2="236" y2="32" stroke="#1e293b" />
+      <text x="14" y="54" class="mono" font-size="11" fill="#7dd3fc">track</text>
+      <text x="72" y="54" class="mono" font-size="11" fill="#e2e8f0">"Intelligent Sci."</text>
+      <text x="14" y="76" class="mono" font-size="11" fill="#a5b4fc">vision</text>
+      <text x="72" y="76" class="mono" font-size="11" fill="#e2e8f0">"PnP · Armor 2-stage"</text>
+      <text x="14" y="98" class="mono" font-size="11" fill="#67e8f9">agent</text>
+      <text x="72" y="98" class="mono" font-size="11" fill="#e2e8f0">"G3 Pass@1 83.3%"</text>
+      <text x="14" y="120" class="mono" font-size="11" fill="#34d399">status</text>
+      <text x="72" y="120" class="mono" font-size="11" fill="#e2e8f0">"shipping in public"</text>
+    </g>
+
+    <!-- Right whale + sonar -->
+    <g transform="translate(822, 6)">
+      <circle cx="182" cy="104" r="90" fill="none" stroke="#22d3ee" stroke-opacity="0.22" stroke-width="1.1" class="sonar" />
+      <circle cx="182" cy="104" r="92" fill="none" stroke="#38bdf8" stroke-opacity="0.14" stroke-dasharray="3 5" />
+      <circle cx="182" cy="104" r="62" fill="none" stroke="#38bdf8" stroke-opacity="0.18" />
+      <line x1="76" y1="104" x2="290" y2="104" stroke="#94a3b8" stroke-opacity="0.09" />
+      <line x1="182" y1="12" x2="182" y2="196" stroke="#94a3b8" stroke-opacity="0.09" />
+
+      <path d="M 88 118 L 124 80 L 180 64 L 236 76 L 270 108 L 244 128 L 198 136 L 140 130 Z"
+            fill="#0ea5e9" fill-opacity="0.14" stroke="#7dd3fc" stroke-width="1.5" />
+      <path d="M 264 106 L 302 82 L 290 112 L 306 138 L 264 120 Z"
+            fill="#6366f1" fill-opacity="0.22" stroke="#818cf8" stroke-width="1.35" />
+      <polyline points="124,80 176,104 236,76" fill="none" stroke="#7dd3fc" stroke-width="0.9" stroke-opacity="0.42" />
+      <polyline points="140,130 176,104 198,136" fill="none" stroke="#7dd3fc" stroke-width="0.9" stroke-opacity="0.34" />
+      <line x1="176" y1="104" x2="270" y2="108" stroke="#bae6fd" stroke-width="0.9" stroke-opacity="0.42" />
+
+      <circle cx="124" cy="80" r="3" fill="#22d3ee" class="pulse" />
+      <circle cx="180" cy="64" r="2.5" fill="#e2e8f0" />
+      <circle cx="176" cy="104" r="3.6" fill="#818cf8" class="pulse" />
+      <circle cx="236" cy="76" r="2.8" fill="#7dd3fc" />
+      <circle cx="270" cy="108" r="2.6" fill="#38bdf8" />
     </g>
   </g>
 
-  <rect x="1" y="1" width="1198" height="298" rx="18" fill="none" stroke="#38bdf8" stroke-opacity="0.28" stroke-width="1.3" />
+  <rect x="1" y="1" width="1198" height="218" rx="16" fill="none" stroke="#38bdf8" stroke-opacity="0.28" stroke-width="1.2" />
 </svg>
